@@ -43,6 +43,9 @@
 [Bb]uild-*/
 cmake-build-*/
 
+# Editor config
+.vscode/
+
 # CMake generated files
 CMakeFiles/
 CMakeCache.txt
@@ -59,6 +62,11 @@ compile_commands.json
 
 # vcpkg
 vcpkg_installed/
+
+# Conan
+CMakeUserPresets.json
+conan*.sh
+conan*.ps1
 
 # debug information files
 *.dwo

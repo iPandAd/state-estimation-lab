@@ -1,0 +1,20 @@
+---
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  modernize-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  -bugprone-easily-swappable-parameters,
+  -modernize-use-trailing-return-type,
+  -readability-magic-numbers,
+  -readability-identifier-length,
+  -readability-function-cognitive-complexity
+
+WarningsAsErrors: ''
+# Only report diagnostics from headers under the project's src/ and include/
+# directories; third-party code (Eigen, fmt, system) is excluded.
+HeaderFilterRegex: '.*/(src|include)/.*'
+FormatStyle: file
